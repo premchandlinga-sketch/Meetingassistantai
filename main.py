@@ -77,7 +77,7 @@ def create_calendar_event(meeting):
     }
 
     created_event = service.events().insert(
-        calendarId='saichandlinga@gmail.com',
+        calendarId='premchandlinga@gmail.com',
         body=event
     ).execute()
 
@@ -517,7 +517,7 @@ async def push_summary(meeting_id: int):
     try:
         # get existing event
         event = service.events().get(
-            calendarId='saichandlinga@gmail.com',
+            calendarId='premchandlinga@gmail.com',
             eventId=meeting.calendar_event_id
         ).execute()
 
@@ -530,7 +530,7 @@ Summary:
 """
 
         updated_event = service.events().update(
-            calendarId='saichandlinga@gmail.com',
+            calendarId='premchandlinga@gmail.com',
             eventId=meeting.calendar_event_id,
             body=event
         ).execute()
